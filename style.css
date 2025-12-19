@@ -1,0 +1,106 @@
+
+/* RESET */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Arial', sans-serif;
+}
+
+/* BACKGROUND */
+body {
+    min-height: 100vh;
+    background: linear-gradient(135deg, #fbc2eb, #fddede);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* KOTAK UTAMA */
+.container {
+    background-color: #fff7f9;
+    width: 360px;
+    padding: 25px;
+    border-radius: 18px;
+    box-shadow: 0 12px 30px rgba(255, 182, 193, 0.35);
+}
+
+/* JUDUL */
+.container h1 {
+    text-align: center;
+    margin-bottom: 20px;
+    color: #e75480;
+    font-weight: bold;
+}
+
+/* INPUT */
+.input-area {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+.input-area input {
+    flex: 1;
+    padding: 10px;
+    border: 2px solid #f3a6b5;
+    border-radius: 10px;
+    outline: none;
+}
+
+.input-area input:focus {
+    border-color: #e75480;
+}
+
+.input-area button {
+    padding: 10px 16px;
+    background-color: #f3a6b5;
+    color: white;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.input-area button:hover {
+    background-color: #e75480;
+}
+
+/* LIST */
+.todo-list {
+    list-style: none;
+}
+
+.todo-list li {
+    background-color: #ffeef3;
+    padding: 12px;
+    border-radius: 12px;
+    margin-bottom: 10px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+/* SELESAI */
+.todo-list li.completed span {
+    text-decoration: line-through;
+    color: #b0a0a5;
+}
+
+/* TOMBOL */
+.action button {
+    padding: 6px 12px;
+    border: none;
+    border-radius: 8px;
+    color: white;
+    cursor: pointer;
+    font-size: 12px;
+}
+
+.action .done {
+    background-color: #a8d5ba;
+}
+
+.action .delete {
+    background-color: #f4a6a6;
+}
